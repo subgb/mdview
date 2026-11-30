@@ -1,0 +1,59 @@
+@import 'github-markdown-css/github-markdown.css';
+
+.markdown-body {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 984px;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: clamp(24px, 4.5vw, 48px) clamp(20px, 6vw, 64px) 64px;
+  overflow-wrap: break-word;
+}
+.markdown-body *, .markdown-body *::before, .markdown-body *::after { box-sizing: border-box; }
+.markdown-body pre, .markdown-body code { overflow-wrap: normal; }
+.markdown-body [id] { scroll-margin-top: 18px; }
+.markdown-body img { height: auto; }
+.markdown-body .image-alt { color: var(--fgColor-muted); font-style: italic; }
+
+.hljs-comment, .hljs-quote { color: #59636e; }
+.hljs-keyword, .hljs-selector-tag, .hljs-deletion { color: #cf222e; }
+.hljs-string, .hljs-regexp, .hljs-addition { color: #0a3069; }
+.hljs-title, .hljs-section { color: #8250df; }
+.hljs-number, .hljs-literal, .hljs-attr, .hljs-built_in, .hljs-variable { color: #0550ae; }
+.hljs-name, .hljs-type { color: #116329; }
+@media (prefers-color-scheme: dark) {
+  .hljs-comment, .hljs-quote { color: #9198a1; }
+  .hljs-keyword, .hljs-selector-tag, .hljs-deletion { color: #ff7b72; }
+  .hljs-string, .hljs-regexp, .hljs-addition { color: #a5d6ff; }
+  .hljs-title, .hljs-section { color: #d2a8ff; }
+  .hljs-number, .hljs-literal, .hljs-attr, .hljs-built_in, .hljs-variable { color: #79c0ff; }
+  .hljs-name, .hljs-type { color: #7ee787; }
+}
+
+.markdown-body.dark-code-mode pre {
+  color-scheme: dark;
+  color: #c9d1d9;
+  background-color: #131d30;
+  border: 1px solid #36445b;
+  padding: 10px 14px;
+  font-size: 0.875em;
+  line-height: 1.65;
+}
+
+.markdown-body.dark-code-mode pre > code {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+  padding: 10px 12px;
+  border-radius: 4px;
+  background-color: #0d1117;
+}
+
+/* GitHub Dark colors for the token classes emitted by rehype-highlight. */
+.dark-code-mode pre :is(.hljs-comment, .hljs-quote) { color: #8b949e; }
+.dark-code-mode pre :is(.hljs-keyword, .hljs-selector-tag, .hljs-type, .hljs-deletion) { color: #ff7b72; }
+.dark-code-mode pre :is(.hljs-string, .hljs-regexp) { color: #a5d6ff; }
+.dark-code-mode pre :is(.hljs-title, .hljs-section) { color: #d2a8ff; }
+.dark-code-mode pre :is(.hljs-number, .hljs-literal, .hljs-attr, .hljs-operator, .hljs-variable) { color: #79c0ff; }
+.dark-code-mode pre :is(.hljs-built_in, .hljs-symbol) { color: #ffa657; }
+.dark-code-mode pre :is(.hljs-name, .hljs-addition) { color: #7ee787; }
